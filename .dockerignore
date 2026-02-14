@@ -1,0 +1,23 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Git / IDE
+.git/
+.vscode/
+.idea/
+
+# Env and local runtime
+.env
+.env.*
+!/.env.docker
+!/.env.docker.example
+
+# Build / cache
+*.log
+*.tmp
+
+# Large local artifacts not needed at build time
+ARV. TestTask (Practical) - FAQ Chatbot - v1.1.pdf

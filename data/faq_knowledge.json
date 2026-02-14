@@ -1,0 +1,122 @@
+[
+  {
+    "id": "faq_001",
+    "category": "services",
+    "question_en": "What services does your company provide?",
+    "answer_en": "We provide AI solution consulting, chatbot development, workflow automation, and analytics dashboards for service-based businesses.",
+    "question_fa": "شرکت شما چه خدماتی ارائه می‌دهد؟",
+    "answer_fa": "ما مشاوره راهکارهای هوش مصنوعی، توسعه چت‌بات، اتوماسیون فرایندها و داشبوردهای تحلیلی برای کسب‌وکارهای خدماتی ارائه می‌دهیم."
+  },
+  {
+    "id": "faq_002",
+    "category": "pricing",
+    "question_en": "How is project pricing calculated?",
+    "answer_en": "Pricing is based on project scope, integration complexity, and support level. We share a written quote after requirement discovery.",
+    "question_fa": "قیمت‌گذاری پروژه‌ها چگونه محاسبه می‌شود؟",
+    "answer_fa": "قیمت‌گذاری بر اساس دامنه پروژه، پیچیدگی یکپارچه‌سازی و سطح پشتیبانی انجام می‌شود. پس از جلسه نیازسنجی، پیشنهاد کتبی ارائه می‌کنیم."
+  },
+  {
+    "id": "faq_003",
+    "category": "pricing",
+    "question_en": "Do you offer fixed-price packages?",
+    "answer_en": "Yes. For standard chatbot and FAQ automation cases, we offer fixed-price starter and growth packages.",
+    "question_fa": "آیا پکیج قیمت ثابت دارید؟",
+    "answer_fa": "بله. برای سناریوهای استاندارد چت‌بات و اتوماسیون FAQ، پکیج‌های قیمت ثابت پایه و رشد ارائه می‌دهیم."
+  },
+  {
+    "id": "faq_004",
+    "category": "engagement",
+    "question_en": "What does the collaboration process look like?",
+    "answer_en": "Our process has four steps: discovery, solution design, implementation, and handover with training.",
+    "question_fa": "فرایند همکاری با شما چگونه است؟",
+    "answer_fa": "فرایند همکاری ما چهار مرحله دارد: نیازسنجی، طراحی راهکار، پیاده‌سازی، و تحویل همراه با آموزش."
+  },
+  {
+    "id": "faq_005",
+    "category": "timeline",
+    "question_en": "How long does onboarding usually take?",
+    "answer_en": "Onboarding typically takes 3 to 7 business days depending on data readiness and access approvals.",
+    "question_fa": "فرایند شروع همکاری معمولاً چقدر طول می‌کشد؟",
+    "answer_fa": "شروع همکاری معمولاً بین 3 تا 7 روز کاری زمان می‌برد و به آماده بودن داده‌ها و دسترسی‌ها بستگی دارد."
+  },
+  {
+    "id": "faq_006",
+    "category": "support",
+    "question_en": "What support options are available after launch?",
+    "answer_en": "We offer standard business-hours support and premium 24/7 support under separate service-level agreements.",
+    "question_fa": "بعد از تحویل پروژه چه نوع پشتیبانی ارائه می‌دهید؟",
+    "answer_fa": "پس از تحویل، پشتیبانی استاندارد در ساعات اداری و پشتیبانی ویژه 24/7 تحت توافق‌نامه سطح خدمت ارائه می‌شود."
+  },
+  {
+    "id": "faq_007",
+    "category": "security",
+    "question_en": "How do you handle customer data security?",
+    "answer_en": "We follow least-privilege access, encrypted data transfer, and role-based controls. Sensitive data handling is documented per project.",
+    "question_fa": "امنیت داده‌های مشتریان چگونه مدیریت می‌شود؟",
+    "answer_fa": "ما اصل حداقل دسترسی، انتقال رمزنگاری‌شده داده و کنترل دسترسی مبتنی بر نقش را رعایت می‌کنیم. نحوه مدیریت داده حساس برای هر پروژه مستندسازی می‌شود."
+  },
+  {
+    "id": "faq_008",
+    "category": "integration",
+    "question_en": "Can your chatbot integrate with CRM systems?",
+    "answer_en": "Yes. We can integrate with common CRM platforms through APIs and webhooks after technical validation.",
+    "question_fa": "آیا چت‌بات شما با CRM یکپارچه می‌شود؟",
+    "answer_fa": "بله. پس از ارزیابی فنی، امکان یکپارچه‌سازی با CRMهای رایج از طریق API و وب‌هوک وجود دارد."
+  },
+  {
+    "id": "faq_009",
+    "category": "scheduling",
+    "question_en": "How can we schedule a consultation call?",
+    "answer_en": "You can request a consultation through our contact form. Our team confirms available time slots by email.",
+    "question_fa": "چطور می‌توانیم جلسه مشاوره رزرو کنیم؟",
+    "answer_fa": "از طریق فرم تماس درخواست ثبت کنید؛ تیم ما زمان‌های در دسترس را از طریق ایمیل تایید می‌کند."
+  },
+  {
+    "id": "faq_010",
+    "category": "scope",
+    "question_en": "What is not included in your standard chatbot package?",
+    "answer_en": "Custom ERP integrations, domain-specific legal review, and on-premise deployment are not included in the standard package.",
+    "question_fa": "چه مواردی در پکیج استاندارد چت‌بات شامل نمی‌شود؟",
+    "answer_fa": "یکپارچه‌سازی اختصاصی ERP، بازبینی حقوقی تخصصی دامنه، و استقرار on-premise در پکیج استاندارد لحاظ نمی‌شود."
+  },
+  {
+    "id": "faq_011",
+    "category": "deployment",
+    "question_en": "Do you provide on-premise deployment?",
+    "answer_en": "Yes, on-premise deployment is available as an enterprise add-on after infrastructure assessment.",
+    "question_fa": "آیا استقرار on-premise هم ارائه می‌دهید؟",
+    "answer_fa": "بله، استقرار on-premise به‌صورت افزونه سازمانی و پس از ارزیابی زیرساخت قابل ارائه است."
+  },
+  {
+    "id": "faq_012",
+    "category": "revision",
+    "question_en": "How many revision rounds are included?",
+    "answer_en": "Two revision rounds are included in implementation milestones. Additional revisions are billed separately.",
+    "question_fa": "چند مرحله اصلاح در پروژه لحاظ شده است؟",
+    "answer_fa": "در هر مایلستون پیاده‌سازی، دو مرحله اصلاح لحاظ شده و اصلاحات بیشتر به‌صورت جداگانه محاسبه می‌شود."
+  },
+  {
+    "id": "faq_013",
+    "category": "ownership",
+    "question_en": "Who owns the project deliverables after completion?",
+    "answer_en": "Ownership terms are defined in contract. In standard contracts, clients own approved deliverables after final payment.",
+    "question_fa": "مالکیت خروجی‌های پروژه بعد از تحویل با چه کسی است؟",
+    "answer_fa": "شرایط مالکیت در قرارداد مشخص می‌شود. در قراردادهای استاندارد، پس از تسویه نهایی مالکیت خروجی تاییدشده با کارفرما است."
+  },
+  {
+    "id": "faq_014",
+    "category": "communication",
+    "question_en": "How do we track project progress?",
+    "answer_en": "Progress is tracked with weekly status updates, milestone checklists, and a shared project board.",
+    "question_fa": "پیشرفت پروژه را چطور پیگیری کنیم؟",
+    "answer_fa": "پیشرفت پروژه با گزارش هفتگی، چک‌لیست مایلستون‌ها و برد مشترک پروژه پیگیری می‌شود."
+  },
+  {
+    "id": "faq_015",
+    "category": "payment",
+    "question_en": "What payment terms do you offer?",
+    "answer_en": "Typical terms are milestone-based payments: project start, mid-delivery, and final acceptance.",
+    "question_fa": "شرایط پرداخت شما چگونه است؟",
+    "answer_fa": "شرایط رایج پرداخت مبتنی بر مایلستون است: شروع پروژه، میانه تحویل، و پذیرش نهایی."
+  }
+]

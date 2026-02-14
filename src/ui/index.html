@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FAQ RAG Chatbot</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Vazirmatn:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/ui/styles.css" />
+  </head>
+  <body>
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+    <main class="shell">
+      <header class="topbar">
+        <div class="brand">
+          <p class="eyebrow">RAG FAQ Assistant</p>
+          <h1>Arvin Resaneh</h1>
+          <p class="tagline">Reliable FAQ answers with retrieval-backed context and model transparency.</p>
+        </div>
+        <div class="topbar-actions">
+          <button id="open-faqs" type="button" class="faq-open-btn">Frequently Asked Questions</button>
+          <div class="status-wrap">
+            <span id="status-pill" class="status online" tabindex="0">Ready</span>
+            <div id="status-tooltip" class="status-tooltip" role="status" aria-live="polite"></div>
+          </div>
+        </div>
+      </header>
+
+      <section id="chat" class="chat"></section>
+
+      <details class="settings">
+        <summary>
+          <span>Model Endpoint Override</span>
+          <span id="override-state" class="override-state">Override Off</span>
+        </summary>
+        <div class="settings-grid">
+          <label class="toggle-row wide">
+            <span>Use override</span>
+            <input id="use-override" type="checkbox" />
+          </label>
+          <label>
+            <span>Preset</span>
+            <select id="override-preset">
+              <option value="local_ollama">Local Ollama</option>
+              <option value="external_api">External API</option>
+              <option value="custom">Custom</option>
+            </select>
+          </label>
+          <label>
+            <span>Base URL</span>
+            <input id="base-url" type="text" placeholder="http://localhost:11434/v1" />
+          </label>
+          <label>
+            <span>Model</span>
+            <input id="model-name" type="text" placeholder="qwen3:4b" />
+          </label>
+          <label class="wide">
+            <span>API Key</span>
+            <div class="key-row">
+              <input id="api-key" type="password" placeholder="Optional for local Ollama" />
+              <button id="toggle-api-key" class="secondary-btn" type="button">Show</button>
+            </div>
+          </label>
+          <div class="settings-actions wide">
+            <span id="test-connection-result" class="test-result">Idle</span>
+            <button id="test-connection" type="button" class="secondary-btn">Test connection</button>
+          </div>
+        </div>
+      </details>
+
+      <form id="chat-form" class="composer">
+        <textarea
+          id="question"
+          rows="2"
+          placeholder="Type in English or فارسی..."
+          required
+        ></textarea>
+        <button id="send-btn" type="submit">Send</button>
+        <div id="thinking-indicator" class="thinking hidden" aria-live="polite">Assistant is thinking</div>
+      </form>
+    </main>
+
+    <template id="message-template">
+      <article class="msg">
+        <div class="meta-row">
+          <div class="meta"></div>
+          <div class="msg-actions">
+            <button type="button" class="msg-action" data-action="copy" title="Copy answer">Copy</button>
+            <button type="button" class="msg-action" data-action="regenerate" title="Regenerate answer">Regenerate</button>
+            <button type="button" class="msg-action" data-action="like" title="Helpful">Like</button>
+            <button type="button" class="msg-action" data-action="dislike" title="Not helpful">Dislike</button>
+          </div>
+        </div>
+        <div class="bubble"></div>
+      </article>
+    </template>
+
+    <section id="faq-modal" class="faq-modal" aria-hidden="true">
+      <div id="faq-modal-backdrop" class="faq-modal-backdrop"></div>
+      <div class="faq-modal-card" role="dialog" aria-modal="true" aria-labelledby="faq-modal-title">
+        <div class="faq-modal-head">
+          <div>
+            <h2 id="faq-modal-title">Help Center</h2>
+            <p class="faq-modal-sub">Search and reuse frequent user questions.</p>
+          </div>
+          <button id="close-faqs" type="button" class="faq-close-btn">Close</button>
+        </div>
+        <label class="faq-search-wrap">
+          <span>Search questions</span>
+          <input id="faq-search" type="text" placeholder="Search in English or فارسی..." />
+        </label>
+        <div id="faq-list" class="faq-modal-list"></div>
+      </div>
+    </section>
+
+    <script src="/ui/app.js"></script>
+  </body>
+</html>
